@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Teacher Diary – Govt High School 10 FW Chishtian</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b5d3b">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2ee;--card:#fff;--ink:#14261c;--mute:#5b6b61;--g:#0b5d3b;--on:#fff;--gl:#dcebe2;--y:#f2c94c;--r:#b3261e;--line:#cfdad3;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#101a14;--card:#18251d;--ink:#e6efe9;--mute:#9bb0a3;--g:#4fb383;--on:#0c1a12;--gl:#21352a;--line:#2c4034;--r:#ff8a80;color-scheme:dark}}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 'Source Sans 3',system-ui,sans-serif;padding-bottom:84px}
+header{background:var(--g);color:var(--on);padding:calc(14px + env(safe-area-inset-top,0px)) 16px 12px;border-bottom:5px solid var(--y);display:flex;justify-content:space-between;align-items:center;gap:10px}
+header h1{margin:0;font-size:19px;line-height:1.25}header small{opacity:.85;font-size:13px}
+main{padding:14px;max-width:640px;margin:auto}
+h2{margin:6px 0 10px;font-size:21px}
+.m,small{color:var(--mute);font-size:14px}
+.row,.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px}
+.row{display:flex;align-items:center;gap:8px}.row.free{background:transparent;border-style:dashed}
+.card{padding:10px 12px;margin-bottom:10px}.card p{margin:4px 0}
+.hd{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.pn{min-width:30px;height:30px;border-radius:50%;background:var(--gl);display:grid;place-items:center;font-size:15px;font-weight:700}
+.g{flex:1;min-width:0}
+input,textarea{width:100%;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+label{display:block;margin-bottom:8px;font-size:15px}
+button{font:inherit;cursor:pointer}
+.sm{background:var(--g);color:var(--on);border:0;border-radius:8px;padding:4px 12px;font-size:14px}
+.x{background:transparent;color:var(--r);border:1px solid var(--line)}
+.main{display:block;width:100%;background:var(--g);color:var(--on);border:0;border-radius:10px;padding:10px;font-size:18px;font-weight:700}
+.chips{display:flex;gap:6px;overflow-x:auto;margin-bottom:10px;padding-bottom:4px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:2px 14px}
+.chip.on{background:var(--g);color:var(--on);border-color:var(--g)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+nav{position:fixed;inset:auto 0 0 0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;border:0;background:none;color:var(--mute);padding:10px 0 8px;font-size:15px;border-top:3px solid transparent}
+nav button.on{color:var(--g);font-weight:700;border-top-color:var(--y)}
+.credit{text-align:center;font-size:13px;color:var(--mute);margin:18px 0 4px}
+.err{color:var(--r);font-size:15px;min-height:22px}
+#toast{position:fixed;inset:auto 0 84px 0;margin:auto;width:max-content;max-width:90%;background:var(--ink);color:var(--bg);padding:6px 16px;border-radius:20px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.on{opacity:1}
+.hero{background:var(--g);color:var(--on);border-radius:16px;padding:18px 18px 20px;margin-bottom:12px;position:relative;overflow:hidden}
+.hero small{color:inherit;opacity:.85;font-size:15px}
+.hero h2{margin:2px 0 12px;font-size:29px;line-height:1.15}
+.hero:after{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:var(--y)}
+.stat{display:flex;align-items:baseline;gap:10px}.stat b{font-size:48px;line-height:1}.stat span{opacity:.92;font-size:17px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tiles button{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 12px;text-align:left;color:var(--ink);font-weight:700;font-size:18px;line-height:1.3}
+.tiles button small{display:block;font-weight:400}
+h3{margin:20px 0 8px;font-size:19px}
+.tl{list-style:none;margin:0;padding:0}
+.pd{display:flex;align-items:center;gap:12px;position:relative;padding:7px 0}
+.pd:not(:last-child):before{content:"";position:absolute;left:15px;top:40px;bottom:-7px;width:2px;background:var(--line)}
+.dot{width:32px;height:32px;border-radius:50%;background:var(--g);color:var(--on);display:grid;place-items:center;font-size:15px;flex:none;position:relative;z-index:1}
+.pd.free .dot{background:var(--gl);color:var(--mute)}
+.pb{flex:1;min-width:0}.ps{font-weight:700;font-size:18px;line-height:1.3}
+.chp{display:inline-block;background:var(--gl);border-radius:20px;padding:0 10px;font-size:14px}
+.rc{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--y);border-radius:10px;padding:8px 12px;margin-bottom:8px}
+.rc small{display:block}
+:focus-visible{outline:3px solid var(--y);outline-offset:1px}
+</style></head>
+<body>
+<header><div><h1>Govt High School 10 FW Chishtian</h1><small>Teacher Diary</small></div><button id="out" class="sm" hidden>Sign out</button></header>
+<main><div id="v"><p class="m">Loading…</p></div><p class="credit">Developed by Ali Raza</p></main>
+<nav id="nav" hidden></nav><div id="toast"></div>
+
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getAuth,onAuthStateChanged,signInWithEmailAndPassword,signOut,createUserWithEmailAndPassword,sendPasswordResetEmail} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import {initializeFirestore,persistentLocalCache,doc,getDoc,setDoc,getDocs,addDoc,deleteDoc,collection,query,orderBy,serverTimestamp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+/* 1. PASTE YOUR FIREBASE CONFIG HERE (Firebase console > Project settings > Your apps) */
+const firebaseConfig={apiKey:"AIzaSyCtYOo1mVEnhof63Mam1IrevAID-Hd4T1g",authDomain:"govt-high-school-10-fw.firebaseapp.com",projectId:"govt-high-school-10-fw",appId:"1:429707719572:web:fcacdad5b4301f67461581"};
+
+const app=initializeApp(firebaseConfig);
+const auth=getAuth(app);
+const db=initializeFirestore(app,{localCache:persistentLocalCache()});   // works with weak internet
+const app2=initializeApp(firebaseConfig,'second'),auth2=getAuth(app2);   // used only to create teacher accounts
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+let me=null,tab='today',selDay=new Date().getDay()||1,draft={},ttCache={},tmr;
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tmr);tmr=setTimeout(()=>t.classList.remove('on'),2600)}
+const fail=e=>toast(e&&e.code?e.code.replace('auth/','').replace(/-/g,' '):'Something went wrong');
+
+/* ---------- auth ---------- */
+onAuthStateChanged(auth,async u=>{
+  if(!u){me=null;showLogin();return}
+  try{
+    const s=await getDoc(doc(db,'users',u.uid));
+    if(!s.exists()){me=null;$('#v').innerHTML='<h2>Account not set up</h2><p class="m">Ask the principal to add your profile, then sign in again.</p>';$('#out').hidden=false;$('#nav').hidden=true;return}
+    me={uid:u.uid,...s.data()};start();
+  }catch(e){fail(e)}
+});
+$('#out').onclick=()=>signOut(auth);
+function showLogin(){
+  $('#out').hidden=true;$('#nav').hidden=true;
+  $('#v').innerHTML=`<h2>Sign in</h2><div class="card">
+  <label>Email<input id="em" type="email" autocomplete="username"></label>
+  <label>Password<input id="pw" type="password" autocomplete="current-password"></label>
+  <p class="err" id="er"></p><button class="main" id="go">Sign in</button>
+  <p><button class="sm x" id="fp">Forgot password?</button></p></div>`;
+  $('#go').onclick=async()=>{try{await signInWithEmailAndPassword(auth,$('#em').value.trim(),$('#pw').value)}catch(e){$('#er').textContent='Wrong email or password.'}};
+  $('#fp').onclick=async()=>{const e=$('#em').value.trim();if(!e){$('#er').textContent='Type your email first.';return}try{await sendPasswordResetEmail(auth,e);toast('Reset email sent')}catch(x){fail(x)}};
+}
+
+/* ---------- shell ---------- */
+function start(){
+  $('#out').hidden=false;$('#nav').hidden=false;
+  const t=[['today','Today'],['tt','Timetable'],['diary','Diary']];
+  if(me.role==='admin')t.push(['staff','Teachers']);
+  $('#nav').innerHTML=t.map(([k,l])=>`<button data-t="${k}">${l}</button>`).join('');
+  $('#nav').onclick=e=>{const k=e.target.dataset.t;if(k){tab=k;render()}};
+  render();
+}
+async function render(){
+  document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
+  try{$('#v').innerHTML=await({today:vToday,tt:vTT,diary:vDiary,staff:vStaff})[tab]();bind()}catch(e){fail(e)}
+  scrollTo(0,0);
+}
+
+/* ---------- timetable (users/{uid}/timetable/{day}) ---------- */
+async function getDay(d,uid=me.uid){
+  const k=uid+d;if(ttCache[k])return ttCache[k];
+  const s=await getDoc(doc(db,'users',uid,'timetable',String(d)));
+  return ttCache[k]=s.exists()?s.data():{};
+}
+async function vToday(){
+  const now=new Date(),d=now.getDay(),h=now.getHours();
+  const hi=h<12?'Good morning':h<17?'Good afternoon':'Good evening';
+  const label=now.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
+  const first=(me.name||'').split(' ')[0];
+  let rows='',n=0;
+  if(d!==0){const t=await getDay(d);
+    for(let p=1;p<=8;p++){const x=t[p]||{};
+      if(x.c||x.s){n++;rows+=`<li class="pd"><b class="dot">${p}</b><div class="pb"><div class="ps">${esc(x.s||'Subject not set')}</div><span class="chp">${esc(x.c||'Class not set')}</span></div><button class="sm" data-di="${p}">Diary</button></li>`}
+      else rows+=`<li class="pd free"><b class="dot">${p}</b><div class="pb"><small>Free period</small></div></li>`}}
+  let recent='';
+  try{const l=(await loadDiary(me.uid)).slice(0,3);
+    recent=l.length?l.map(e=>`<div class="rc"><strong>${esc(e.top)}</strong><small>${esc(e.c)} ${esc(e.s)}</small><small>${esc(e.dt)}</small></div>`).join(''):'<p class="m">Your diary entries will appear here.</p>'}catch(e){recent=''}
+  const msg=d===0?'<p class="m">Today is Sunday. Enjoy your day off.</p>':n?'':'<p class="m">Your timetable for today is empty. Add it under Timetable.</p>';
+  return `<section class="hero"><small>${label}</small><h2>${hi}, ${esc(first)}</h2><div class="stat"><b>${d===0?'–':n}</b><span>${d===0?'no classes today':n===1?'class today':'classes today'}</span></div></section>
+  <div class="tiles"><button data-go="diary">Write diary<small>Plan or record a lesson</small></button><button data-go="tt">Timetable<small>Edit your periods</small></button></div>
+  <h3>Today's periods</h3>${msg}<ul class="tl">${rows}</ul>
+  <h3>Recent diary</h3>${recent}`;
+}
+async function vTodayOld(){
+  const d=new Date().getDay(),label=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
+  if(d===0)return `<h2>${label}</h2><p class="m">Today is Sunday.</p>`;
+  const t=await getDay(d);let rows='',n=0;
+  for(let p=1;p<=8;p++){const x=t[p]||{};
+    if(x.c||x.s){n++;rows+=`<div class="row"><b class="pn">${p}</b><div class="g"><div>${esc(x.s)}</div><small>${esc(x.c)}</small></div><button class="sm" data-di="${p}">Write diary</button></div>`}
+    else rows+=`<div class="row free"><b class="pn">${p}</b><div class="g"><small>Free period</small></div></div>`}
+  return `<h2>Hello, ${esc(me.name)}</h2><p class="m">${label}</p>${n?'':'<p class="m">Your timetable for today is empty. Fill it in under Timetable.</p>'}${rows}`;
+}
+async function vTT(){
+  const t=await getDay(selDay);
+  const ch=[1,2,3,4,5,6].map(i=>`<button class="chip ${i===selDay?'on':''}" data-day="${i}">${days[i]}</button>`).join('');
+  let r='';for(let p=1;p<=8;p++){const x=t[p]||{};
+    r+=`<div class="row"><b class="pn">${p}</b><input aria-label="Class" placeholder="Class" data-p="${p}" data-k="c" value="${esc(x.c)}"><input aria-label="Subject" placeholder="Subject" data-p="${p}" data-k="s" value="${esc(x.s)}"></div>`}
+  return `<h2>Timetable</h2><div class="chips">${ch}</div>${r}<p class="m">Changes save automatically.</p>`;
+}
+let saveT;
+function saveTT(p,k,v){
+  const cur=ttCache[me.uid+selDay]=ttCache[me.uid+selDay]||{};
+  cur[p]=Object.assign(cur[p]||{},{[k]:v});
+  clearTimeout(saveT);const day=selDay;
+  saveT=setTimeout(()=>setDoc(doc(db,'users',me.uid,'timetable',String(day)),cur).catch(fail),600);
+}
+
+/* ---------- diary / lesson plan (users/{uid}/diary/{id}) ---------- */
+function diaryCards(list,canDelete){
+  return list.map(e=>`<div class="card"><div class="hd"><strong>${esc(e.top)}</strong><small>${esc(e.dt)}</small></div><small>${esc(e.c)} ${esc(e.s)}</small>
+  ${e.ob?`<p><strong>Objective:</strong> ${esc(e.ob)}</p>`:''}${e.ac?`<p><strong>Method:</strong> ${esc(e.ac)}</p>`:''}${e.hw?`<p><strong>Homework:</strong> ${esc(e.hw)}</p>`:''}${e.nx?`<p><strong>Next lesson:</strong> ${esc(e.nx)}</p>`:''}
+  ${canDelete?`<button class="sm x" data-del="${e.id}">Delete</button>`:''}</div>`).join('')||'<p class="m">No entries yet.</p>';
+}
+async function loadDiary(uid){
+  const s=await getDocs(query(collection(db,'users',uid,'diary'),orderBy('createdAt','desc')));
+  return s.docs.map(d=>({id:d.id,...d.data()}));
+}
+async function vDiary(){
+  const d=draft,today=new Date().toISOString().slice(0,10);
+  const f=(id,l,v,ta)=>`<label>${l}${ta?`<textarea id="${id}" rows="2">${esc(v)}</textarea>`:`<input id="${id}" value="${esc(v)}">`}</label>`;
+  return `<h2>Diary and lesson plan</h2><div class="card">
+  <label>Date<input type="date" id="dDt" value="${today}"></label>
+  <div class="two">${f('dC','Class',d.c||'')}${f('dS','Subject',d.s||'')}</div>
+  ${f('dTop','Topic','')}${f('dOb','Objective (what students should learn)','',1)}${f('dAc','Teaching method','',1)}${f('dHw','Homework','',1)}${f('dNx','Plan for next lesson','',1)}
+  <button class="main" id="addDi">Save entry</button></div>
+  <h2>Previous entries</h2>${diaryCards(await loadDiary(me.uid),true)}`;
+}
+
+/* ---------- admin: teachers ---------- */
+async function vStaff(){
+  const s=await getDocs(collection(db,'users'));
+  const rows=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>(a.name||'').localeCompare(b.name||''))
+   .map(u=>`<div class="row"><div class="g"><div>${esc(u.name)}</div><small>${esc(u.email)} · ${esc(u.role)}</small></div><button class="sm" data-view="${u.id}" data-name="${esc(u.name)}">View diary</button></div>`).join('');
+  return `<h2>Add a teacher</h2><div class="card">
+  <label>Full name<input id="tN"></label><label>Email<input id="tE" type="email"></label>
+  <label>Temporary password (min 6 characters)<input id="tP"></label>
+  <p class="err" id="er"></p><button class="main" id="addT">Create account</button></div>
+  <h2>All staff</h2>${rows}<div id="tv"></div>`;
+}
+
+/* ---------- events ---------- */
+function bind(){
+  const v=$('#v');
+  v.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{selDay=+b.dataset.day;render()});
+  v.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{tab=b.dataset.go;render()});
+  v.querySelectorAll('input[data-p]').forEach(i=>i.oninput=()=>saveTT(i.dataset.p,i.dataset.k,i.value));
+  v.querySelectorAll('[data-di]').forEach(b=>b.onclick=async()=>{const x=(await getDay(new Date().getDay()))[b.dataset.di]||{};draft={c:x.c,s:x.s};tab='diary';render()});
+  v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
+    if(b.dataset.s!=='1'){b.dataset.s='1';b.textContent='Tap again to delete';return}
+    await deleteDoc(doc(db,'users',me.uid,'diary',b.dataset.del)).catch(fail);render()});
+  const a=$('#addDi');if(a)a.onclick=async()=>{
+    const g=i=>$('#'+i).value.trim();if(!g('dTop')){toast('Enter a topic');return}
+    try{await addDoc(collection(db,'users',me.uid,'diary'),{dt:g('dDt'),c:g('dC'),s:g('dS'),top:g('dTop'),ob:g('dOb'),ac:g('dAc'),hw:g('dHw'),nx:g('dNx'),createdAt:serverTimestamp()});draft={};toast('Saved');render()}catch(e){fail(e)}};
+  const t=$('#addT');if(t)t.onclick=async()=>{
+    const n=$('#tN').value.trim(),e=$('#tE').value.trim(),p=$('#tP').value;
+    if(!n||!e||p.length<6){$('#er').textContent='Fill all fields. Password needs 6+ characters.';return}
+    try{const c=await createUserWithEmailAndPassword(auth2,e,p);
+      await setDoc(doc(db,'users',c.user.uid),{name:n,email:e,role:'teacher'});
+      await signOut(auth2);toast('Teacher added');render()}catch(x){$('#er').textContent=x.code==='auth/email-already-in-use'?'This email already has an account.':'Could not create account.'}};
+  v.querySelectorAll('[data-view]').forEach(b=>b.onclick=async()=>{
+    try{const l=await loadDiary(b.dataset.view);$('#tv').innerHTML=`<h2>${esc(b.dataset.name)}: diary</h2>${diaryCards(l,false)}`;$('#tv').scrollIntoView()}catch(e){fail(e)}});
+}
+</script></body></html>
